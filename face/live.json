@@ -1,5 +1,5 @@
 {
- "time": "2026-12-15 23:10:42",
+ "time": "2026-12-15 23:21:39",
  "clips": {
   "Bt1-35": {
    "src": "clips/Bt1-35.mp4",
@@ -128,6 +128,16 @@
    "size": [
     512,
     490
+   ],
+   "review": false
+  },
+  "F060_01": {
+   "src": "clips/F060_01.mp4",
+   "frames": 97,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
    ],
    "review": false
   },
@@ -291,6 +301,16 @@
    ],
    "review": false
   },
+  "Bt1-17": {
+   "src": "clips/Bt1-17.mp4",
+   "frames": 89,
+   "fps": 30.0,
+   "size": [
+    512,
+    362
+   ],
+   "review": false
+  },
   "Bt1-18": {
    "src": "clips/Bt1-18.mp4",
    "frames": 89,
@@ -441,6 +461,16 @@
    ],
    "review": false
   },
+  "Bt1-33": {
+   "src": "clips/Bt1-33.mp4",
+   "frames": 56,
+   "fps": 30.0,
+   "size": [
+    512,
+    564
+   ],
+   "review": false
+  },
   "Bt1-34": {
    "src": "clips/Bt1-34.mp4",
    "frames": 59,
@@ -508,6 +538,16 @@
    "size": [
     512,
     364
+   ],
+   "review": false
+  },
+  "Bt1-42": {
+   "src": "clips/Bt1-42.mp4",
+   "frames": 89,
+   "fps": 30.0,
+   "size": [
+    512,
+    262
    ],
    "review": false
   },
@@ -581,6 +621,16 @@
    ],
    "review": false
   },
+  "Bt1-50": {
+   "src": "clips/Bt1-50.mp4",
+   "frames": 37,
+   "fps": 30.0,
+   "size": [
+    512,
+    342
+   ],
+   "review": false
+  },
   "Bt1-51": {
    "src": "clips/Bt1-51.mp4",
    "frames": 22,
@@ -641,6 +691,36 @@
    ],
    "review": false
   },
+  "Bt1-57": {
+   "src": "clips/Bt1-57.mp4",
+   "frames": 37,
+   "fps": 30.0,
+   "size": [
+    512,
+    332
+   ],
+   "review": false
+  },
+  "Bt1-58": {
+   "src": "clips/Bt1-58.mp4",
+   "frames": 97,
+   "fps": 30.0,
+   "size": [
+    512,
+    320
+   ],
+   "review": false
+  },
+  "Bt1-59": {
+   "src": "clips/Bt1-59.mp4",
+   "frames": 97,
+   "fps": 30.0,
+   "size": [
+    512,
+    274
+   ],
+   "review": false
+  },
   "Bt1-60": {
    "src": "clips/Bt1-60.mp4",
    "frames": 37,
@@ -688,6 +768,36 @@
    "size": [
     512,
     352
+   ],
+   "review": false
+  },
+  "Bt1-65": {
+   "src": "clips/Bt1-65.mp4",
+   "frames": 89,
+   "fps": 30.0,
+   "size": [
+    512,
+    320
+   ],
+   "review": false
+  },
+  "Bt1-66": {
+   "src": "clips/Bt1-66.mp4",
+   "frames": 89,
+   "fps": 30.0,
+   "size": [
+    512,
+    322
+   ],
+   "review": false
+  },
+  "Bt1-67": {
+   "src": "clips/Bt1-67.mp4",
+   "frames": 12,
+   "fps": 30.0,
+   "size": [
+    512,
+    342
    ],
    "review": false
   },
@@ -741,6 +851,36 @@
    ],
    "review": false
   },
+  "Bt1-73": {
+   "src": "clips/Bt1-73.mp4",
+   "frames": 12,
+   "fps": 30.0,
+   "size": [
+    512,
+    324
+   ],
+   "review": false
+  },
+  "Bt1-74": {
+   "src": "clips/Bt1-74.mp4",
+   "frames": 56,
+   "fps": 30.0,
+   "size": [
+    512,
+    640
+   ],
+   "review": false
+  },
+  "Bt1-75": {
+   "src": "clips/Bt1-75.mp4",
+   "frames": 40,
+   "fps": 30.0,
+   "size": [
+    512,
+    342
+   ],
+   "review": false
+  },
   "Bt2-001": {
    "src": "clips/Bt2-001.mp4",
    "frames": 16,
@@ -774,6 +914,36 @@
   "Bt2-004": {
    "src": "clips/Bt2-004.mp4",
    "frames": 56,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-005": {
+   "src": "clips/Bt2-005.mp4",
+   "frames": 89,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-006": {
+   "src": "clips/Bt2-006.mp4",
+   "frames": 59,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-008": {
+   "src": "clips/Bt2-008.mp4",
+   "frames": 12,
    "fps": 30.0,
    "size": [
     512,
@@ -831,6 +1001,26 @@
    ],
    "review": false
   },
+  "Bt2-014": {
+   "src": "clips/Bt2-014.mp4",
+   "frames": 89,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-016": {
+   "src": "clips/Bt2-016.mp4",
+   "frames": 12,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
   "Bt2-017": {
    "src": "clips/Bt2-017.mp4",
    "frames": 59,
@@ -881,6 +1071,26 @@
    ],
    "review": false
   },
+  "Bt2-022": {
+   "src": "clips/Bt2-022.mp4",
+   "frames": 56,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-024": {
+   "src": "clips/Bt2-024.mp4",
+   "frames": 40,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
   "Bt2-025": {
    "src": "clips/Bt2-025.mp4",
    "frames": 16,
@@ -914,6 +1124,36 @@
   "Bt2-028": {
    "src": "clips/Bt2-028.mp4",
    "frames": 89,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-029": {
+   "src": "clips/Bt2-029.mp4",
+   "frames": 89,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-030": {
+   "src": "clips/Bt2-030.mp4",
+   "frames": 25,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-032": {
+   "src": "clips/Bt2-032.mp4",
+   "frames": 40,
    "fps": 30.0,
    "size": [
     512,
@@ -961,9 +1201,49 @@
    ],
    "review": false
   },
+  "Bt2-037": {
+   "src": "clips/Bt2-037.mp4",
+   "frames": 56,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-038": {
+   "src": "clips/Bt2-038.mp4",
+   "frames": 25,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-040": {
+   "src": "clips/Bt2-040.mp4",
+   "frames": 12,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
   "Bt2-041": {
    "src": "clips/Bt2-041.mp4",
    "frames": 56,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-042": {
+   "src": "clips/Bt2-042.mp4",
+   "frames": 89,
    "fps": 30.0,
    "size": [
     512,
@@ -991,9 +1271,39 @@
    ],
    "review": false
   },
+  "Bt2-045": {
+   "src": "clips/Bt2-045.mp4",
+   "frames": 12,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-048": {
+   "src": "clips/Bt2-048.mp4",
+   "frames": 59,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
   "Bt2-049": {
    "src": "clips/Bt2-049.mp4",
    "frames": 89,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-050": {
+   "src": "clips/Bt2-050.mp4",
+   "frames": 40,
    "fps": 30.0,
    "size": [
     512,
@@ -1021,9 +1331,39 @@
    ],
    "review": false
   },
+  "Bt2-053": {
+   "src": "clips/Bt2-053.mp4",
+   "frames": 40,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-054": {
+   "src": "clips/Bt2-054.mp4",
+   "frames": 25,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
   "Bt2-057": {
    "src": "clips/Bt2-057.mp4",
    "frames": 59,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-058": {
+   "src": "clips/Bt2-058.mp4",
+   "frames": 56,
    "fps": 30.0,
    "size": [
     512,
@@ -1041,9 +1381,49 @@
    ],
    "review": false
   },
+  "Bt2-060": {
+   "src": "clips/Bt2-060.mp4",
+   "frames": 89,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-061": {
+   "src": "clips/Bt2-061.mp4",
+   "frames": 97,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-064": {
+   "src": "clips/Bt2-064.mp4",
+   "frames": 37,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
   "Bt2-065": {
    "src": "clips/Bt2-065.mp4",
    "frames": 97,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-066": {
+   "src": "clips/Bt2-066.mp4",
+   "frames": 22,
    "fps": 30.0,
    "size": [
     512,
@@ -1061,9 +1441,39 @@
    ],
    "review": false
   },
+  "Bt2-068": {
+   "src": "clips/Bt2-068.mp4",
+   "frames": 37,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-069": {
+   "src": "clips/Bt2-069.mp4",
+   "frames": 37,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
   "Bt2-073": {
    "src": "clips/Bt2-073.mp4",
    "frames": 37,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-074": {
+   "src": "clips/Bt2-074.mp4",
+   "frames": 22,
    "fps": 30.0,
    "size": [
     512,
@@ -1081,9 +1491,39 @@
    ],
    "review": false
   },
+  "Bt2-076": {
+   "src": "clips/Bt2-076.mp4",
+   "frames": 37,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-077": {
+   "src": "clips/Bt2-077.mp4",
+   "frames": 22,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
   "Bt2-081": {
    "src": "clips/Bt2-081.mp4",
    "frames": 12,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-082": {
+   "src": "clips/Bt2-082.mp4",
+   "frames": 25,
    "fps": 30.0,
    "size": [
     512,
@@ -1101,9 +1541,39 @@
    ],
    "review": false
   },
+  "Bt2-084": {
+   "src": "clips/Bt2-084.mp4",
+   "frames": 59,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-085": {
+   "src": "clips/Bt2-085.mp4",
+   "frames": 89,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
   "Bt2-089": {
    "src": "clips/Bt2-089.mp4",
    "frames": 16,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-090": {
+   "src": "clips/Bt2-090.mp4",
+   "frames": 56,
    "fps": 30.0,
    "size": [
     512,
@@ -1121,9 +1591,39 @@
    ],
    "review": false
   },
+  "Bt2-092": {
+   "src": "clips/Bt2-092.mp4",
+   "frames": 89,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-093": {
+   "src": "clips/Bt2-093.mp4",
+   "frames": 25,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
   "Bt2-097": {
    "src": "clips/Bt2-097.mp4",
    "frames": 12,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "Bt2-098": {
+   "src": "clips/Bt2-098.mp4",
+   "frames": 40,
    "fps": 30.0,
    "size": [
     512,
@@ -1138,6 +1638,26 @@
    "size": [
     512,
     384
+   ],
+   "review": false
+  },
+  "Bt2-100": {
+   "src": "clips/Bt2-100.mp4",
+   "frames": 40,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "C004": {
+   "src": "clips/C004.mp4",
+   "frames": 23,
+   "fps": 30.0,
+   "size": [
+    512,
+    298
    ],
    "review": false
   },
@@ -1161,6 +1681,26 @@
    ],
    "review": false
   },
+  "C067": {
+   "src": "clips/C067.mp4",
+   "frames": 10,
+   "fps": 30.0,
+   "size": [
+    512,
+    292
+   ],
+   "review": false
+  },
+  "C076": {
+   "src": "clips/C076.mp4",
+   "frames": 10,
+   "fps": 30.0,
+   "size": [
+    512,
+    312
+   ],
+   "review": false
+  },
   "D003": {
    "src": "clips/D003.mp4",
    "frames": 17,
@@ -1178,6 +1718,26 @@
    "size": [
     512,
     424
+   ],
+   "review": false
+  },
+  "D008": {
+   "src": "clips/D008.mp4",
+   "frames": 25,
+   "fps": 30.0,
+   "size": [
+    512,
+    426
+   ],
+   "review": false
+  },
+  "D009": {
+   "src": "clips/D009.mp4",
+   "frames": 12,
+   "fps": 30.0,
+   "size": [
+    512,
+    380
    ],
    "review": false
   },
@@ -1201,6 +1761,16 @@
    ],
    "review": false
   },
+  "D018": {
+   "src": "clips/D018.mp4",
+   "frames": 21,
+   "fps": 30.0,
+   "size": [
+    512,
+    376
+   ],
+   "review": false
+  },
   "D022": {
    "src": "clips/D022.mp4",
    "frames": 15,
@@ -1220,6 +1790,116 @@
     384
    ],
    "review": false
+  },
+  "D029": {
+   "src": "clips/D029.mp4",
+   "frames": 25,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "D042": {
+   "src": "clips/D042.mp4",
+   "frames": 36,
+   "fps": 30.0,
+   "size": [
+    512,
+    424
+   ],
+   "review": false
+  },
+  "D044": {
+   "src": "clips/D044.mp4",
+   "frames": 53,
+   "fps": 30.0,
+   "size": [
+    512,
+    364
+   ],
+   "review": false
+  },
+  "D050": {
+   "src": "clips/D050.mp4",
+   "frames": 41,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "D052": {
+   "src": "clips/D052.mp4",
+   "frames": 37,
+   "fps": 30.0,
+   "size": [
+    512,
+    362
+   ],
+   "review": false
+  },
+  "D063": {
+   "src": "clips/D063.mp4",
+   "frames": 21,
+   "fps": 30.0,
+   "size": [
+    512,
+    356
+   ],
+   "review": false
+  },
+  "D071": {
+   "src": "clips/D071.mp4",
+   "frames": 51,
+   "fps": 30.0,
+   "size": [
+    512,
+    382
+   ],
+   "review": false
+  },
+  "D087": {
+   "src": "clips/D087.mp4",
+   "frames": 21,
+   "fps": 30.0,
+   "size": [
+    512,
+    348
+   ],
+   "review": false
+  },
+  "F027_05": {
+   "src": "clips/F027_05.mp4",
+   "frames": 62,
+   "fps": 30.0,
+   "size": [
+    512,
+    410
+   ],
+   "review": false
+  },
+  "F027_07": {
+   "src": "clips/F027_07.mp4",
+   "frames": 62,
+   "fps": 30.0,
+   "size": [
+    512,
+    410
+   ],
+   "review": false
+  },
+  "F027_13": {
+   "src": "clips/F027_13.mp4",
+   "frames": 62,
+   "fps": 30.0,
+   "size": [
+    512,
+    410
+   ],
+   "review": false
   }
  },
  "states": {
@@ -1237,7 +1917,7 @@
   "C049": "verified",
   "N038": "verified",
   "D007": "verified",
-  "F060_01": "running",
+  "F060_01": "verified",
   "Bt1-01": "verified",
   "Bt1-02": "verified",
   "Bt1-03": "verified",
@@ -1254,7 +1934,7 @@
   "Bt1-14": "verified",
   "Bt1-15": "verified",
   "Bt1-16": "verified",
-  "Bt1-17": "running",
+  "Bt1-17": "verified",
   "Bt1-18": "verified",
   "Bt1-19": "verified",
   "Bt1-20": "verified",
@@ -1270,7 +1950,7 @@
   "Bt1-30": "verified",
   "Bt1-31": "verified",
   "Bt1-32": "verified",
-  "Bt1-33": "running",
+  "Bt1-33": "verified",
   "Bt1-34": "verified",
   "Bt1-36": "verified",
   "Bt1-37": "verified",
@@ -1278,7 +1958,7 @@
   "Bt1-39": "verified",
   "Bt1-40": "verified",
   "Bt1-41": "verified",
-  "Bt1-42": "running",
+  "Bt1-42": "verified",
   "Bt1-43": "verified",
   "Bt1-44": "verified",
   "Bt1-45": "verified",
@@ -1286,225 +1966,225 @@
   "Bt1-47": "verified",
   "Bt1-48": "verified",
   "Bt1-49": "verified",
-  "Bt1-50": "queued",
+  "Bt1-50": "verified",
   "Bt1-51": "verified",
   "Bt1-52": "verified",
   "Bt1-53": "verified",
   "Bt1-54": "verified",
   "Bt1-55": "verified",
   "Bt1-56": "verified",
-  "Bt1-57": "running",
-  "Bt1-58": "queued",
-  "Bt1-59": "running",
+  "Bt1-57": "verified",
+  "Bt1-58": "verified",
+  "Bt1-59": "verified",
   "Bt1-60": "verified",
   "Bt1-61": "verified",
   "Bt1-62": "verified",
   "Bt1-63": "verified",
   "Bt1-64": "verified",
-  "Bt1-65": "running",
-  "Bt1-66": "queued",
-  "Bt1-67": "running",
+  "Bt1-65": "verified",
+  "Bt1-66": "verified",
+  "Bt1-67": "verified",
   "Bt1-68": "verified",
   "Bt1-69": "verified",
   "Bt1-70": "verified",
   "Bt1-71": "verified",
   "Bt1-72": "verified",
-  "Bt1-73": "queued",
-  "Bt1-74": "queued",
-  "Bt1-75": "running",
+  "Bt1-73": "verified",
+  "Bt1-74": "verified",
+  "Bt1-75": "verified",
   "Bt2-001": "verified",
   "Bt2-002": "verified",
   "Bt2-003": "verified",
   "Bt2-004": "verified",
-  "Bt2-005": "running",
-  "Bt2-006": "queued",
-  "Bt2-007": "queued",
-  "Bt2-008": "queued",
+  "Bt2-005": "verified",
+  "Bt2-006": "verified",
+  "Bt2-007": "running",
+  "Bt2-008": "verified",
   "Bt2-009": "verified",
   "Bt2-010": "verified",
   "Bt2-011": "verified",
   "Bt2-012": "verified",
   "Bt2-013": "verified",
-  "Bt2-014": "queued",
-  "Bt2-015": "queued",
-  "Bt2-016": "queued",
+  "Bt2-014": "verified",
+  "Bt2-015": "running",
+  "Bt2-016": "verified",
   "Bt2-017": "verified",
   "Bt2-018": "verified",
   "Bt2-019": "verified",
   "Bt2-020": "verified",
   "Bt2-021": "verified",
-  "Bt2-022": "queued",
-  "Bt2-023": "queued",
-  "Bt2-024": "queued",
+  "Bt2-022": "verified",
+  "Bt2-023": "running",
+  "Bt2-024": "verified",
   "Bt2-025": "verified",
   "Bt2-026": "verified",
   "Bt2-027": "verified",
   "Bt2-028": "verified",
-  "Bt2-029": "running",
-  "Bt2-030": "queued",
+  "Bt2-029": "verified",
+  "Bt2-030": "verified",
   "Bt2-031": "queued",
-  "Bt2-032": "queued",
+  "Bt2-032": "verified",
   "Bt2-033": "verified",
   "Bt2-034": "verified",
   "Bt2-035": "verified",
   "Bt2-036": "verified",
-  "Bt2-037": "running",
-  "Bt2-038": "queued",
+  "Bt2-037": "verified",
+  "Bt2-038": "verified",
   "Bt2-039": "queued",
-  "Bt2-040": "queued",
+  "Bt2-040": "verified",
   "Bt2-041": "verified",
-  "Bt2-042": "running",
+  "Bt2-042": "verified",
   "Bt2-043": "verified",
   "Bt2-044": "verified",
-  "Bt2-045": "queued",
-  "Bt2-046": "queued",
+  "Bt2-045": "verified",
+  "Bt2-046": "running",
   "Bt2-047": "queued",
-  "Bt2-048": "queued",
+  "Bt2-048": "verified",
   "Bt2-049": "verified",
-  "Bt2-050": "running",
+  "Bt2-050": "verified",
   "Bt2-051": "verified",
   "Bt2-052": "verified",
-  "Bt2-053": "queued",
-  "Bt2-054": "queued",
+  "Bt2-053": "verified",
+  "Bt2-054": "verified",
   "Bt2-055": "queued",
-  "Bt2-056": "queued",
+  "Bt2-056": "running",
   "Bt2-057": "verified",
-  "Bt2-058": "queued",
+  "Bt2-058": "verified",
   "Bt2-059": "verified",
-  "Bt2-060": "running",
-  "Bt2-061": "queued",
-  "Bt2-062": "queued",
+  "Bt2-060": "verified",
+  "Bt2-061": "verified",
+  "Bt2-062": "running",
   "Bt2-063": "queued",
-  "Bt2-064": "queued",
+  "Bt2-064": "verified",
   "Bt2-065": "verified",
-  "Bt2-066": "queued",
+  "Bt2-066": "verified",
   "Bt2-067": "verified",
-  "Bt2-068": "running",
-  "Bt2-069": "queued",
-  "Bt2-070": "queued",
+  "Bt2-068": "verified",
+  "Bt2-069": "verified",
+  "Bt2-070": "running",
   "Bt2-071": "queued",
-  "Bt2-072": "queued",
+  "Bt2-072": "running",
   "Bt2-073": "verified",
-  "Bt2-074": "queued",
+  "Bt2-074": "verified",
   "Bt2-075": "verified",
-  "Bt2-076": "running",
-  "Bt2-077": "queued",
+  "Bt2-076": "verified",
+  "Bt2-077": "verified",
   "Bt2-078": "queued",
   "Bt2-079": "queued",
-  "Bt2-080": "queued",
+  "Bt2-080": "running",
   "Bt2-081": "verified",
-  "Bt2-082": "queued",
+  "Bt2-082": "verified",
   "Bt2-083": "verified",
-  "Bt2-084": "queued",
-  "Bt2-085": "queued",
+  "Bt2-084": "verified",
+  "Bt2-085": "verified",
   "Bt2-086": "queued",
   "Bt2-087": "queued",
   "Bt2-088": "queued",
   "Bt2-089": "verified",
-  "Bt2-090": "queued",
+  "Bt2-090": "verified",
   "Bt2-091": "verified",
-  "Bt2-092": "queued",
-  "Bt2-093": "queued",
+  "Bt2-092": "verified",
+  "Bt2-093": "verified",
   "Bt2-094": "queued",
   "Bt2-095": "queued",
   "Bt2-096": "queued",
   "Bt2-097": "verified",
-  "Bt2-098": "queued",
+  "Bt2-098": "verified",
   "Bt2-099": "verified",
-  "Bt2-100": "queued",
-  "C004": "queued",
+  "Bt2-100": "verified",
+  "C004": "verified",
   "C013": "queued",
   "C016": "queued",
   "C022": "queued",
   "C040": "verified",
-  "C043": "queued",
+  "C043": "running",
   "C061": "verified",
-  "C067": "queued",
-  "C076": "queued",
+  "C067": "verified",
+  "C076": "verified",
   "C085": "queued",
   "D001": "queued",
   "D002": "queued",
   "D003": "verified",
-  "D004": "queued",
+  "D004": "running",
   "D005": "verified",
-  "D008": "queued",
-  "D009": "queued",
+  "D008": "verified",
+  "D009": "verified",
   "D010": "queued",
   "D011": "queued",
   "D012": "queued",
   "D013": "verified",
   "D015": "queued",
   "D016": "verified",
-  "D017": "queued",
-  "D018": "queued",
+  "D017": "running",
+  "D018": "verified",
   "D019": "queued",
   "D020": "queued",
   "D021": "queued",
   "D022": "verified",
   "D023": "queued",
   "D026": "verified",
-  "D028": "queued",
-  "D029": "queued",
+  "D028": "running",
+  "D029": "verified",
   "D030": "queued",
   "D031": "queued",
   "D033": "queued",
   "D034": "running",
   "D035": "queued",
   "D036": "running",
-  "D037": "queued",
-  "D038": "queued",
+  "D037": "running",
+  "D038": "running",
   "D039": "queued",
   "D040": "queued",
   "D041": "queued",
-  "D042": "running",
+  "D042": "verified",
   "D043": "queued",
-  "D044": "running",
+  "D044": "verified",
   "D045": "queued",
-  "D046": "queued",
+  "D046": "running",
   "D047": "queued",
   "D048": "queued",
   "D049": "queued",
-  "D050": "running",
+  "D050": "verified",
   "D051": "queued",
-  "D052": "running",
+  "D052": "verified",
   "D053": "queued",
-  "D055": "queued",
+  "D055": "running",
   "D056": "queued",
   "D057": "queued",
   "D058": "queued",
-  "D063": "queued",
+  "D063": "verified",
   "D066": "queued",
-  "D071": "queued",
+  "D071": "verified",
   "D073": "queued",
   "D074": "queued",
   "D079": "queued",
   "D081": "queued",
   "D082": "queued",
-  "D087": "queued",
+  "D087": "verified",
   "D089": "queued",
-  "D090": "queued",
+  "D090": "running",
   "F013_02": "queued",
   "F013_03": "queued",
   "F027_02": "queued",
   "F027_03": "queued",
   "F027_04": "queued",
-  "F027_05": "queued",
+  "F027_05": "verified",
   "F027_06": "queued",
-  "F027_07": "queued",
+  "F027_07": "verified",
   "F027_08": "queued",
   "F027_09": "queued",
   "F027_10": "queued",
   "F027_11": "queued",
   "F027_12": "queued",
-  "F027_13": "queued",
+  "F027_13": "verified",
   "F027_14": "queued",
-  "F041_01": "queued",
+  "F041_01": "running",
   "F050_01": "queued",
   "F050_02": "queued",
   "F050_03": "queued",
   "F050_04": "queued",
   "F050_05": "queued",
-  "F050_06": "queued",
+  "F050_06": "running",
   "F050_07": "queued",
   "F050_08": "queued",
   "F050_09": "queued",
@@ -1512,7 +2192,7 @@
   "F054_03": "queued",
   "F054_04": "queued",
   "F054_05": "queued",
-  "F054_06": "queued",
+  "F054_06": "running",
   "F054_07": "queued",
   "F054_08": "queued",
   "F054_09": "queued",
