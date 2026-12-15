@@ -20,7 +20,12 @@ function card(v){
   make(label,'span',text,accent?'hot':'');link(label,'单独看 ↗',src);
   const stage=make(box,'div','','stage'),vid=/\.mp4$/.test(src);
   const e=make(stage,vid?'video':'img');e.dataset.url=src;e.setAttribute('aria-label',v.name+' '+text);
-  e.onerror=()=>{if(!e.getAttribute('src'))return; e.hidden=true;make(stage,'span','媒体未载入，请点单独看')};
+  let failures=0;
+  e.onerror=()=>{if(!e.getAttribute('src')||!a.isConnected)return;
+   if(++failures<=2){setTimeout(()=>{if(!a.isConnected||!e.getAttribute('src')||!e.error&&vid)return;e.src=src+'?load='+failures;if(vid&&inView&&!manual)e.play().catch(()=>{})},1200*failures);return}
+   e.hidden=true;const notice=make(stage,'span','媒体未载入');const retry=make(notice,'button','重新加载');
+   retry.onclick=ev=>{ev.stopPropagation();failures=0;notice.remove();e.hidden=false;e.src=src;if(vid)start()}
+  };
   if(vid){e.defaultMuted=e.muted=true;e.playsInline=true;e.preload='none';e.loop=true;movies.push(e);stage.onclick=()=>toggle()}
   else {e.alt=v.name;e.loading='lazy'}
  }
@@ -37,7 +42,11 @@ function card(v){
  let seek,clock,button;
  const master=movies.at(-1);
  const duration=()=>master&&Number.isFinite(master.duration)?master.duration:0;
- function scrub(t){for(const m of movies)if(m.readyState&&isFinite(m.duration))m.currentTime=Math.min(m.duration-.001,Math.max(0,t*m.duration));paint()}
+ function position(m,t){
+  if(m.readyState&&Number.isFinite(m.duration)){m.currentTime=Math.min(m.duration-.001,Math.max(0,t*m.duration));delete m.queuedSeek}
+  else m.queuedSeek=t
+ }
+ function scrub(t){for(const m of movies)position(m,t);paint()}
  function paint(){
   if(!duration())return;
   const t=master.currentTime/duration();seek.value=String(t);
@@ -58,7 +67,12 @@ function card(v){
   clock=make(c,'span','0.00 s','time');
   const select=make(c,'select');select.setAttribute('aria-label','播放速度');for(const r of [.25,.5,1,1.5,2])select.add(new Option(r+'×',r,false,r===1));
   select.onchange=()=>{rate=+select.value;movies.forEach(m=>m.playbackRate=rate);paint()};
-  master.ontimeupdate=master.onloadedmetadata=paint;
+  master.ontimeupdate=paint;
+  for(const m of movies)m.onloadedmetadata=()=>{
+   if(m.queuedSeek!=null)position(m,m.queuedSeek);
+   else if(m!==master&&duration())position(m,master.currentTime/duration());
+   paint()
+  };
  }
  a._show=on=>{inView=on;if(on){
   if(!armed){for(const e of a.querySelectorAll('[data-url]'))e.src=e.dataset.url;armed=true}
