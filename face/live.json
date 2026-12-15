@@ -1,5 +1,5 @@
 {
- "time": "2026-12-16 01:52:43",
+ "time": "2026-12-16 02:03:41",
  "clips": {
   "Bt1-35": {
    "src": "clips/Bt1-35.mp4",
@@ -95,6 +95,16 @@
    "src": "clips/F066_01.mp4",
    "frames": 99,
    "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "F044_01": {
+   "src": "clips/F044_01.mp4",
+   "frames": 1501,
+   "fps": 24.0,
    "size": [
     512,
     384
@@ -3933,7 +3943,7 @@
   "D060": "verified",
   "F027_01": "verified",
   "F066_01": "verified",
-  "F044_01": "running",
+  "F044_01": "verified",
   "C049": "verified",
   "N038": "verified",
   "D007": "verified",
