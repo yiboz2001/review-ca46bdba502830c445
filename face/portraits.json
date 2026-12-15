@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 02:10:15",
+ "updated": "2026-12-16 02:21:05",
  "items": {
   "N050": {
    "state": "verified",
@@ -1691,9 +1691,9 @@
   "D050": {
    "state": "verified",
    "frame": 20,
-   "earlier": true,
-   "front": "heads/D050-front.jpg",
-   "detail": "heads/D050-detail.jpg"
+   "earlier": false,
+   "front": "heads/D050-r2-front.jpg",
+   "detail": "heads/D050-r2-detail.jpg"
   },
   "D051": {
    "state": "verified",
