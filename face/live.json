@@ -1,5 +1,5 @@
 {
- "time": "2026-12-15 23:53:23",
+ "time": "2026-12-16 00:03:57",
  "clips": {
   "Bt1-35": {
    "src": "clips/Bt1-35.mp4",
@@ -2311,6 +2311,16 @@
    ],
    "review": false
   },
+  "D041": {
+   "src": "clips/D041.mp4",
+   "frames": 143,
+   "fps": 30.0,
+   "size": [
+    512,
+    410
+   ],
+   "review": false
+  },
   "D042": {
    "src": "clips/D042.mp4",
    "frames": 36,
@@ -2401,6 +2411,16 @@
    ],
    "review": false
   },
+  "D051": {
+   "src": "clips/D051.mp4",
+   "frames": 50,
+   "fps": 30.0,
+   "size": [
+    512,
+    344
+   ],
+   "review": false
+  },
   "D052": {
    "src": "clips/D052.mp4",
    "frames": 37,
@@ -2448,6 +2468,16 @@
    "size": [
     512,
     350
+   ],
+   "review": false
+  },
+  "D058": {
+   "src": "clips/D058.mp4",
+   "frames": 113,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
    ],
    "review": false
   },
@@ -2541,6 +2571,16 @@
    ],
    "review": false
   },
+  "D089": {
+   "src": "clips/D089.mp4",
+   "frames": 47,
+   "fps": 30.0,
+   "size": [
+    512,
+    422
+   ],
+   "review": false
+  },
   "D090": {
    "src": "clips/D090.mp4",
    "frames": 37,
@@ -2603,6 +2643,16 @@
   },
   "F027_05": {
    "src": "clips/F027_05.mp4",
+   "frames": 62,
+   "fps": 30.0,
+   "size": [
+    512,
+    410
+   ],
+   "review": false
+  },
+  "F027_06": {
+   "src": "clips/F027_06.mp4",
    "frames": 62,
    "fps": 30.0,
    "size": [
@@ -2681,6 +2731,16 @@
    ],
    "review": false
   },
+  "F027_14": {
+   "src": "clips/F027_14.mp4",
+   "frames": 62,
+   "fps": 30.0,
+   "size": [
+    512,
+    410
+   ],
+   "review": false
+  },
   "F041_01": {
    "src": "clips/F041_01.mp4",
    "frames": 33,
@@ -2723,6 +2783,16 @@
   },
   "F050_04": {
    "src": "clips/F050_04.mp4",
+   "frames": 88,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "F050_05": {
+   "src": "clips/F050_05.mp4",
    "frames": 88,
    "fps": 30.0,
    "size": [
@@ -2791,8 +2861,28 @@
    ],
    "review": false
   },
+  "F054_05": {
+   "src": "clips/F054_05.mp4",
+   "frames": 113,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
   "F054_06": {
    "src": "clips/F054_06.mp4",
+   "frames": 113,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "F054_07": {
+   "src": "clips/F054_07.mp4",
    "frames": 113,
    "fps": 30.0,
    "size": [
@@ -2843,6 +2933,16 @@
   },
   "F054_19": {
    "src": "clips/F054_19.mp4",
+   "frames": 113,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "F054_20": {
+   "src": "clips/F054_20.mp4",
    "frames": 113,
    "fps": 30.0,
    "size": [
@@ -2911,6 +3011,36 @@
    ],
    "review": false
   },
+  "F069_03": {
+   "src": "clips/F069_03.mp4",
+   "frames": 321,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "F069_04": {
+   "src": "clips/F069_04.mp4",
+   "frames": 321,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "F069_06": {
+   "src": "clips/F069_06.mp4",
+   "frames": 321,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
   "F069_08": {
    "src": "clips/F069_08.mp4",
    "frames": 321,
@@ -2918,6 +3048,16 @@
    "size": [
     512,
     384
+   ],
+   "review": false
+  },
+  "N001": {
+   "src": "clips/N001.mp4",
+   "frames": 107,
+   "fps": 30.0,
+   "size": [
+    512,
+    348
    ],
    "review": false
   },
@@ -2938,6 +3078,16 @@
    "size": [
     512,
     358
+   ],
+   "review": false
+  },
+  "N004": {
+   "src": "clips/N004.mp4",
+   "frames": 37,
+   "fps": 30.0,
+   "size": [
+    512,
+    368
    ],
    "review": false
   },
@@ -2981,6 +3131,26 @@
    ],
    "review": false
   },
+  "N012": {
+   "src": "clips/N012.mp4",
+   "frames": 89,
+   "fps": 30.0,
+   "size": [
+    512,
+    498
+   ],
+   "review": false
+  },
+  "N013": {
+   "src": "clips/N013.mp4",
+   "frames": 49,
+   "fps": 30.0,
+   "size": [
+    512,
+    316
+   ],
+   "review": false
+  },
   "N016": {
    "src": "clips/N016.mp4",
    "frames": 51,
@@ -2988,6 +3158,46 @@
    "size": [
     512,
     392
+   ],
+   "review": false
+  },
+  "N018": {
+   "src": "clips/N018.mp4",
+   "frames": 49,
+   "fps": 30.0,
+   "size": [
+    512,
+    320
+   ],
+   "review": false
+  },
+  "N019": {
+   "src": "clips/N019.mp4",
+   "frames": 145,
+   "fps": 30.0,
+   "size": [
+    512,
+    440
+   ],
+   "review": false
+  },
+  "N022": {
+   "src": "clips/N022.mp4",
+   "frames": 113,
+   "fps": 30.0,
+   "size": [
+    512,
+    320
+   ],
+   "review": false
+  },
+  "N024": {
+   "src": "clips/N024.mp4",
+   "frames": 89,
+   "fps": 30.0,
+   "size": [
+    512,
+    402
    ],
    "review": false
   },
@@ -3028,6 +3238,126 @@
    "size": [
     512,
     400
+   ],
+   "review": false
+  },
+  "N039": {
+   "src": "clips/N039.mp4",
+   "frames": 7,
+   "fps": 30.0,
+   "size": [
+    512,
+    390
+   ],
+   "review": false
+  },
+  "N040": {
+   "src": "clips/N040.mp4",
+   "frames": 33,
+   "fps": 30.0,
+   "size": [
+    512,
+    308
+   ],
+   "review": false
+  },
+  "N041": {
+   "src": "clips/N041.mp4",
+   "frames": 49,
+   "fps": 30.0,
+   "size": [
+    512,
+    330
+   ],
+   "review": false
+  },
+  "N045": {
+   "src": "clips/N045.mp4",
+   "frames": 62,
+   "fps": 30.0,
+   "size": [
+    512,
+    328
+   ],
+   "review": false
+  },
+  "N049": {
+   "src": "clips/N049.mp4",
+   "frames": 49,
+   "fps": 30.0,
+   "size": [
+    512,
+    324
+   ],
+   "review": false
+  },
+  "N053": {
+   "src": "clips/N053.mp4",
+   "frames": 49,
+   "fps": 30.0,
+   "size": [
+    512,
+    336
+   ],
+   "review": false
+  },
+  "N058": {
+   "src": "clips/N058.mp4",
+   "frames": 81,
+   "fps": 30.0,
+   "size": [
+    512,
+    342
+   ],
+   "review": false
+  },
+  "N063": {
+   "src": "clips/N063.mp4",
+   "frames": 17,
+   "fps": 30.0,
+   "size": [
+    512,
+    358
+   ],
+   "review": false
+  },
+  "N070": {
+   "src": "clips/N070.mp4",
+   "frames": 49,
+   "fps": 30.0,
+   "size": [
+    512,
+    272
+   ],
+   "review": false
+  },
+  "N083": {
+   "src": "clips/N083.mp4",
+   "frames": 89,
+   "fps": 30.0,
+   "size": [
+    512,
+    384
+   ],
+   "review": false
+  },
+  "W026": {
+   "src": "clips/W026.mp4",
+   "frames": 51,
+   "fps": 24.0,
+   "size": [
+    512,
+    308
+   ],
+   "review": false
+  },
+  "W047": {
+   "src": "clips/W047.mp4",
+   "frames": 66,
+   "fps": 24.0,
+   "size": [
+    512,
+    342
    ],
    "review": false
   }
@@ -3265,7 +3595,7 @@
   "D038": "verified",
   "D039": "verified",
   "D040": "verified",
-  "D041": "running",
+  "D041": "verified",
   "D042": "verified",
   "D043": "verified",
   "D044": "verified",
@@ -3275,13 +3605,13 @@
   "D048": "verified",
   "D049": "verified",
   "D050": "verified",
-  "D051": "running",
+  "D051": "verified",
   "D052": "verified",
   "D053": "verified",
   "D055": "verified",
   "D056": "verified",
   "D057": "verified",
-  "D058": "running",
+  "D058": "verified",
   "D063": "verified",
   "D066": "verified",
   "D071": "verified",
@@ -3291,7 +3621,7 @@
   "D081": "verified",
   "D082": "verified",
   "D087": "verified",
-  "D089": "running",
+  "D089": "verified",
   "D090": "verified",
   "F013_02": "verified",
   "F013_03": "verified",
@@ -3299,7 +3629,7 @@
   "F027_03": "verified",
   "F027_04": "verified",
   "F027_05": "verified",
-  "F027_06": "queued",
+  "F027_06": "verified",
   "F027_07": "verified",
   "F027_08": "verified",
   "F027_09": "verified",
@@ -3307,125 +3637,125 @@
   "F027_11": "verified",
   "F027_12": "verified",
   "F027_13": "verified",
-  "F027_14": "queued",
+  "F027_14": "verified",
   "F041_01": "verified",
   "F050_01": "verified",
   "F050_02": "verified",
   "F050_03": "verified",
   "F050_04": "verified",
-  "F050_05": "running",
+  "F050_05": "verified",
   "F050_06": "verified",
-  "F050_07": "queued",
+  "F050_07": "running",
   "F050_08": "verified",
   "F050_09": "verified",
   "F054_02": "verified",
   "F054_03": "verified",
   "F054_04": "verified",
-  "F054_05": "queued",
+  "F054_05": "verified",
   "F054_06": "verified",
-  "F054_07": "queued",
+  "F054_07": "verified",
   "F054_08": "verified",
   "F054_09": "verified",
   "F054_10": "verified",
   "F054_18": "verified",
   "F054_19": "verified",
-  "F054_20": "queued",
+  "F054_20": "verified",
   "F054_21": "verified",
-  "F054_22": "queued",
+  "F054_22": "running",
   "F054_23": "verified",
   "F054_24": "verified",
   "F054_25": "verified",
   "F066_02": "running",
   "F066_03": "running",
-  "F066_04": "queued",
+  "F066_04": "running",
   "F066_05": "verified",
   "F069_01": "queued",
   "F069_02": "verified",
-  "F069_03": "running",
-  "F069_04": "running",
+  "F069_03": "verified",
+  "F069_04": "verified",
   "F069_05": "running",
-  "F069_06": "running",
-  "F069_07": "queued",
+  "F069_06": "verified",
+  "F069_07": "running",
   "F069_08": "verified",
   "F069_09": "queued",
   "H001": "running",
-  "N001": "running",
+  "N001": "verified",
   "N002": "verified",
   "N003": "verified",
-  "N004": "running",
-  "N006": "queued",
+  "N004": "verified",
+  "N006": "running",
   "N007": "verified",
   "N008": "queued",
   "N009": "verified",
   "N010": "verified",
   "N011": "verified",
-  "N012": "running",
-  "N013": "queued",
+  "N012": "verified",
+  "N013": "verified",
   "N015": "queued",
   "N016": "verified",
   "N017": "queued",
-  "N018": "running",
-  "N019": "running",
-  "N022": "running",
-  "N023": "queued",
-  "N024": "queued",
+  "N018": "verified",
+  "N019": "verified",
+  "N022": "verified",
+  "N023": "running",
+  "N024": "verified",
   "N025": "queued",
   "N026": "verified",
   "N027": "queued",
   "N028": "verified",
-  "N029": "queued",
+  "N029": "running",
   "N030": "verified",
   "N032": "queued",
-  "N033": "queued",
+  "N033": "running",
   "N034": "queued",
   "N036": "verified",
   "N037": "queued",
-  "N039": "running",
-  "N040": "queued",
-  "N041": "running",
+  "N039": "verified",
+  "N040": "verified",
+  "N041": "verified",
   "N042": "queued",
-  "N043": "queued",
+  "N043": "running",
   "N044": "queued",
-  "N045": "running",
+  "N045": "verified",
   "N048": "queued",
-  "N049": "queued",
-  "N052": "queued",
-  "N053": "queued",
+  "N049": "verified",
+  "N052": "running",
+  "N053": "verified",
   "N054": "queued",
   "N055": "queued",
   "N057": "queued",
-  "N058": "running",
+  "N058": "verified",
   "N059": "queued",
-  "N061": "queued",
-  "N062": "queued",
-  "N063": "queued",
+  "N061": "running",
+  "N062": "running",
+  "N063": "verified",
   "N065": "queued",
   "N066": "queued",
   "N069": "queued",
-  "N070": "running",
+  "N070": "verified",
   "N073": "queued",
-  "N074": "queued",
+  "N074": "running",
   "N077": "queued",
-  "N078": "queued",
+  "N078": "running",
   "N079": "queued",
   "N081": "queued",
   "N082": "queued",
-  "N083": "queued",
+  "N083": "verified",
   "P016": "queued",
   "W016": "queued",
   "W021": "queued",
-  "W026": "queued",
+  "W026": "verified",
   "W037": "queued",
   "W039": "queued",
   "W045": "queued",
-  "W047": "queued",
+  "W047": "verified",
   "W049": "queued",
   "W050": "queued",
   "W060": "queued",
-  "W067": "queued",
+  "W067": "running",
   "W078": "queued",
   "W079": "queued",
   "W081": "queued",
-  "W085": "queued"
+  "W085": "running"
  }
 }
