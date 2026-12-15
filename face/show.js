@@ -52,7 +52,7 @@ function card(v){
  function toggle(){manual=!master.paused;if(manual)stop();else{inView=true;start()}}
  if(master){
   const c=make(play,'div','','controls');button=make(c,'button','播放');button.onclick=toggle;
-  for(const delta of [-1,1]){const b=make(c,'button',delta<0?'−1 帧':'+1 帧');b.onclick=()=>{manual=true;stop();if(duration())scrub(master.currentTime/duration()+delta/(clip?.frames||Math.round(duration()*30)))}}
+  for(const delta of [-1,1]){const b=make(c,'button',delta<0?'−1 帧':'+1 帧');b.onclick=()=>{manual=true;stop();if(duration()){const n=clip?.frames||v.sourceFrames||Math.round(duration()*30),i=Math.floor(n*master.currentTime/duration());scrub((Math.max(0,Math.min(n-1,i+delta))+.5)/n)}}}
   make(c,'button','重播').onclick=()=>{manual=false;scrub(0);start()};
   seek=make(c,'input','','seek');seek.type='range';seek.min=0;seek.max=1;seek.step='any';seek.value=0;seek.setAttribute('aria-label','同步播放进度');seek.oninput=()=>{manual=true;stop();scrub(+seek.value)};
   clock=make(c,'span','0.00 s','time');
@@ -95,7 +95,7 @@ async function boot(){
  $('clear').onclick=()=>{focusId='';mode='new';$('group').value=$('q').value='';draw()};
  $('layout').onclick=()=>{$('layout').textContent=document.body.classList.toggle('stack')?'并排看':'上下看'};
  draw(false);
- setInterval(async()=>{try{const next=await request('live.json?t='+Math.floor(Date.now()/180000));if(next.time>live.time){live=next;stamp();const btn=make($('stamp'),'button','刷新列表');btn.onclick=()=>{draw(false);stamp()}}}catch{}},180000)
+ setInterval(async()=>{try{const next=await request('live.json?t='+Math.floor(Date.now()/180000));if(next.time>live.time){live=next;stamp();const btn=make($('stamp'),'button','查看更新');btn.onclick=()=>{const a=[...$('list').children].find(el=>el.getBoundingClientRect().bottom>120);const y=a?.getBoundingClientRect().top;draw(false);stamp();if(a&&results.some(r=>r.id===a.id)){while(!$(a.id)&&cursor<results.length)more();scrollBy(0,$(a.id).getBoundingClientRect().top-y)}}}}catch{}},180000)
 }
 $('back').onclick=()=>scrollTo({top:0,behavior:'smooth'});addEventListener('scroll',()=>{$('back').hidden=scrollY<700},{passive:true});
 boot().catch(e=>{$('total').textContent='暂时无法加载，请刷新页面。';console.error(e)});
