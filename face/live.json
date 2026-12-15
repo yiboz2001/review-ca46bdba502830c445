@@ -1,5 +1,5 @@
 {
- "time": "2026-12-16 00:42:38",
+ "time": "2026-12-16 00:53:24",
  "clips": {
   "Bt1-35": {
    "src": "clips/Bt1-35.mp4",
@@ -3441,6 +3441,16 @@
    ],
    "review": false
   },
+  "N037": {
+   "src": "clips/N037.mp4",
+   "frames": 97,
+   "fps": 30.0,
+   "size": [
+    512,
+    336
+   ],
+   "review": false
+  },
   "N039": {
    "src": "clips/N039.mp4",
    "frames": 7,
@@ -3661,6 +3671,16 @@
    ],
    "review": false
   },
+  "N073": {
+   "src": "clips/N073.mp4",
+   "frames": 62,
+   "fps": 30.0,
+   "size": [
+    512,
+    322
+   ],
+   "review": false
+  },
   "N074": {
    "src": "clips/N074.mp4",
    "frames": 24,
@@ -3848,6 +3868,16 @@
    "size": [
     512,
     302
+   ],
+   "review": false
+  },
+  "W081": {
+   "src": "clips/W081.mp4",
+   "frames": 181,
+   "fps": 24.0,
+   "size": [
+    512,
+    356
    ],
    "review": false
   },
@@ -4209,7 +4239,7 @@
   "N033": "verified",
   "N034": "verified",
   "N036": "verified",
-  "N037": "running",
+  "N037": "verified",
   "N039": "verified",
   "N040": "verified",
   "N041": "verified",
@@ -4233,7 +4263,7 @@
   "N066": "verified",
   "N069": "verified",
   "N070": "verified",
-  "N073": "running",
+  "N073": "verified",
   "N074": "verified",
   "N077": "verified",
   "N078": "verified",
@@ -4241,7 +4271,7 @@
   "N081": "verified",
   "N082": "verified",
   "N083": "verified",
-  "P016": "queued",
+  "P016": "running",
   "W016": "verified",
   "W021": "verified",
   "W026": "verified",
@@ -4249,13 +4279,13 @@
   "W039": "verified",
   "W045": "verified",
   "W047": "verified",
-  "W049": "queued",
+  "W049": "running",
   "W050": "verified",
   "W060": "verified",
   "W067": "verified",
   "W078": "verified",
   "W079": "verified",
-  "W081": "running",
+  "W081": "verified",
   "W085": "verified"
  }
 }
