@@ -55,6 +55,116 @@ const observer=new IntersectionObserver(entries=>{
  }
 },{threshold:[0,.04]})
 for(let t of ['visibilitychange','fullscreenchange'])document.addEventListener(t,()=>loaded.forEach(v=>v.sync()))
+// Shared by current and archived video cards. The portrait manifest is independent of the video feed.
+const portraits=(()=>{
+ const views=[['front','正面 · 双眼与鼻头'],['detail','侧前方 · 口鼻与下颌']]
+ const phases={preparing:'近景准备中',importing:'近景正在导入',imported:'近景已导入',queued:'近景排队中',running:'近景渲染中',checking:'近景校验中',finished:'近景等待校验',blocked:'近景提交受阻',error:'近景需复核',failed:'近景未完成',cancelled:'近景已取消',canceled:'近景已取消',verified:'近景文件待核对'}
+ let items=new Map(),busy=false,connected=false,everLoaded=false,focusId=''
+ const has=code=>!!items.get(code)?.ready
+ function zoom(code,r,index){
+  const dlg=make(document.body,'dialog','','portrait-viewer')
+  const bar=make(dlg,'div','','row'),title=make(bar,'strong')
+  const next=make(bar,'button','','mini'),open=link(bar,'单独看 ↗','#'),close=make(bar,'button','关闭 ×','mini')
+  const image=make(dlg,'img')
+  function show(){
+   const [key,label]=views[index]
+   title.textContent=code+' · '+label+r.when
+   dlg.setAttribute('aria-label',title.textContent)
+   next.textContent=index?'看正面':'看侧前方'
+   image.alt=title.textContent;image.src=open.href=r[key]
+  }
+  next.onclick=()=>{index=1-index;show()}
+  close.onclick=()=>dlg.close()
+  dlg.onclick=e=>{if(e.target===dlg||e.target===image)dlg.close()}
+  dlg.onkeydown=e=>{e.stopPropagation();if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();next.click()}}
+  dlg.onclose=()=>dlg.remove()
+  show();dlg.showModal();close.focus()
+ }
+ function draw(section,code){
+  const r=items.get(code)
+  const status=phases[r?.state]||'近景等待回执'
+  const stamp=r?.ready?[r.front,r.detail,r.when].join('|'):status
+  if(section.dataset.stamp===stamp)return
+  section.dataset.stamp=stamp;section.replaceChildren()
+  if(!r?.ready){
+   make(section,'span','头部近景 · 正面和侧前方','soft')
+   make(section,'span',status,['error','failed','blocked','verified'].includes(r?.state)?'warn':'soft')
+   return
+  }
+  const grid=make(section,'div','','portrait-grid')
+  for(const [i,[key,label]]of views.entries()){
+   const tile=make(grid,'div','','pane'),bar=make(tile,'div','','labels')
+   make(bar,'b',label);link(bar,'单独看 ↗',r[key])
+   const button=make(tile,'button','','portrait-zoom')
+   button.setAttribute('aria-label',code+' 放大'+label)
+   const img=make(button,'img')
+   img.alt=code+' '+label+r.when;img.loading='lazy';img.decoding='async'
+   img.onerror=()=>{img.hidden=true;make(button,'span','未能载入，点击重新查看')}
+   img.src=r[key];button.onclick=()=>zoom(code,r,i)
+  }
+  make(section,'small','推荐工程头部近景'+r.when+' · 点击放大，可切换角度')
+ }
+ function mount(pair,code){
+  const box=make(pair,'section','','portraits')
+  box.dataset.code=code;draw(box,code)
+ }
+ function refreshCards(){
+  const scope=Array.isArray(data)?baseRows():data[tab]
+  const n=scope.filter(v=>has(v.code)).length
+  $('portraitCount').textContent=everLoaded?'已回近景 '+n+' / '+scope.length+' 组'+(connected?'':' · 显示上次进度'):connected?'近景等待回执':'近景进度暂不可用'
+  const pick=$('filter').value==='portraits'
+  if(pick){
+   const visible=scope.filter(matches)
+   if(visible.length!==rows.length||visible.some((v,i)=>v!==rows[i])){
+    const anchor=rows.find(r=>loaded.has($('repair-'+r.code)))?.code
+    render(anchor||focusId);focusId=''
+   }
+   if(!rows.length&&$('empty'))$('empty').textContent=everLoaded?'当前筛选下还没有已回近景。':'近景清单尚未就绪，页面会自动更新。'
+  }
+  // A batch may add hundreds of image pairs at once. Keep the video in view
+  // as previously loaded cards above it grow, including deep links.
+  const top=$('filters').getBoundingClientRect().bottom
+  const anchor=scrollY>0&&[...loaded.keys()].find(card=>{
+   const rect=card.getBoundingClientRect()
+   return rect.bottom>top&&rect.top<innerHeight
+  })
+  const y=anchor&&anchor.getBoundingClientRect().top
+  for(const section of document.querySelectorAll('#main .portraits'))draw(section,section.dataset.code)
+  if(anchor){
+   const dy=anchor.getBoundingClientRect().top-y
+   if(Math.abs(dy)>1)scrollBy(0,dy)
+  }
+ }
+ function start(isLocal){
+  const path=isLocal?'mouth/portraits.json':'portraits.json'
+  const interval=isLocal?20000:90000
+  focusId=new URLSearchParams(location.search).get('id')||''
+  $('portraitFilter').onclick=()=>{$('filter').value='portraits';render();refreshCards()}
+  async function update(){
+   if(busy)return
+   busy=true
+   const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000)
+   try{
+    const res=await fetch(path+'?v='+Math.floor(Date.now()/interval),{cache:'no-store',signal:controller.signal})
+    if(!res.ok)throw Error('portraits')
+    const manifest=await res.json()
+    if(!manifest.items||typeof manifest.items!=='object')throw Error('items')
+    const fresh=new Map()
+    for(const [code,r]of Object.entries(manifest.items)){
+     if(!r)continue
+     const valid=views.every(([key])=>typeof r[key]==='string'&&/^(?:mouth\/)?heads\/[\w.-]+\.(?:jpe?g|webp|png)$/i.test(r[key]))
+     fresh.set(code,{...r,ready:r.state==='verified'&&valid&&r.front!==r.detail,when:Number.isInteger(r.frame)?' · 第 '+r.frame+' 帧':''})
+    }
+    items=fresh;everLoaded=connected=true
+   }catch{connected=false}
+   finally{clearTimeout(timer);busy=false}
+   refreshCards()
+  }
+  update();setInterval(update,interval)
+ }
+ return {has,mount,start}
+})()
+
 const local=document.body.dataset.local==='1',params=new URLSearchParams(location.search);
 let tab=params.get('tab')==='library'?'library':'current',rows=[],cards=[],loaded=new Map(),data=[],stamp='',active=0,first=true
 const phase=r=>r.movie?'成片已核验':!r.changes.length?'沿用原件':({queued:'排队中',preparing:'等待导入',running:'沙盒渲染中',checking:'校验中',error:'出片异常',failed:'出片异常',importing:'导入中',imported:'已导入',blocked:'导入等待'})[r.state]||'等待回执'
@@ -84,7 +194,9 @@ function cardFor(r,i){
  const right=pane(films,r.changes.length?'本轮修复后 · 16 采样':'本轮核查',r.movie?.url,true)
  if(!r.movie)right.textContent=r.changes.length?phase(r)+' · 校验后自动显示':'眼口核对通过，沿用左侧原件'
  addBar(pair,r)
+ portraits.mount(pair,r.code)
  const note=make(layout,'div','','notes')
+ /* LOCAL_PROFILE_MOUNT */
  if(r.changes.length){
   make(note,'b','检测出的问题与复核重点','problem')
   for(const [p,issue]of r.changes)make(note,'p',p+' · '+issue)
@@ -125,7 +237,7 @@ function menus(){
 }
 function matches(r){
  const q=$('search').value.toLowerCase().trim(),family=$('family').value,tag=$('filter').value
- return (!$('degree').value||String(r.grade)===$('degree').value)&&(!family||r.group===family)&&(!q||r.search.includes(q))&&(!tag||({ready:r.movie,waiting:r.changes.length&&!r.movie,eye:r.changes.some(x=>x[0]==='眼部'),mouth:r.changes.some(x=>x[0]==='口部'),both:r.changes.length===2,failed:['failed','error','blocked'].includes(r.state),same:!r.changes.length})[tag])
+ return (!$('degree').value||String(r.grade)===$('degree').value)&&(!family||r.group===family)&&(!q||r.search.includes(q))&&(!tag||({portraits:portraits.has(r.code),ready:r.movie,waiting:r.changes.length&&!r.movie,eye:r.changes.some(x=>x[0]==='眼部'),mouth:r.changes.some(x=>x[0]==='口部'),both:r.changes.length===2,failed:['failed','error','blocked'].includes(r.state),same:!r.changes.length})[tag])
 }
 function go(i){if(!cards[i])return;cards[active]?.classList.remove('focused');active=i;cards[i].classList.add('focused');cards[i].scrollIntoView({block:'start'});history.replaceState(null,'',pageURL(tab,rows[i].code))}
 function render(id){
@@ -173,6 +285,7 @@ async function init(){
  $('family').replaceChildren(new Option('全部分类',''));for(const f of new Set(baseRows().map(x=>x.group)))$('family').add(new Option(f,f))
  menus()
  $('filter').replaceChildren(new Option('全部状态',''))
+ $('filter').add(new Option('只看已回近景','portraits'))
  for(const [k,v] of [['ready','只看已有成片'],['waiting','尚未出片'],['eye','眼部修复'],['mouth','口部修复'],['both','眼口合并'],['failed','出片异常'],['same','沿用原件']])if(k!=='same'||tab==='library')$('filter').add(new Option(v,k))
  $('filter').value=params.get('filter')||(params.get('ready')==='1'?'ready':'')
  $('family').onchange=()=>{menus();render()}
@@ -182,6 +295,7 @@ async function init(){
  addEventListener('scroll',()=>{$('up').hidden=scrollY<600},{passive:true})
  new ResizeObserver(()=>document.documentElement.style.setProperty('--bar',($('filters').offsetHeight+10)+'px')).observe($('filters'))
  document.addEventListener('keydown',e=>{if(/INPUT|SELECT|BUTTON|SUMMARY/.test(e.target.tagName))return;const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d)go(Math.max(0,cards.findIndex(c=>c.getBoundingClientRect().bottom>$('filters').offsetHeight+90))+d)})
- history.scrollRestoration='manual';render(params.get('id'));setInterval(update,local?20000:90000)
+ history.scrollRestoration='manual';render(params.get('id'));portraits.start(local);setInterval(update,local?20000:90000)
+ /* LOCAL_PROFILE_START */
 }
 init().catch(e=>{$('main').textContent='读取失败，请刷新页面。';console.error(e)})

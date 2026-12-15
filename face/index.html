@@ -49,13 +49,29 @@ summary{color:#c4d3cd}details[open] summary{margin-bottom:10px}.files code{displ
 .notes .morelinks{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 #archiveCounts span{margin-right:12px;color:var(--muted);font-size:13px}
 @media(max-width:720px){.sampleSheet{gap:5px;padding:6px}.sampleSheet p,.sampleSheet a{font-size:11px}.sampleSheet .labels{gap:2px;margin:0;font-size:12px}.links{gap:9px}nav button{font-size:13px}}
-.frame img{width:100%;height:100%;object-fit:contain}.frame:has(img){padding:0}article{content-visibility:auto;contain-intrinsic-size:auto 540px}</style></head>
+.frame img{width:100%;height:100%;object-fit:contain}.frame:has(img){padding:0}article{content-visibility:auto;contain-intrinsic-size:auto 540px}</style><style>
+.portraits{margin-top:14px;border-top:1px solid var(--line);padding-top:10px;display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.portrait-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:100%}
+.portrait-grid .labels{gap:3px}.portrait-grid b{color:#d4f99a}
+.portrait-zoom{display:grid;place-items:center;aspect-ratio:1;width:100%;padding:0;background:#101314;cursor:zoom-in;border:0;border-radius:8px;overflow:hidden}
+.portrait-zoom img{display:block;width:100%;height:100%;object-fit:contain;min-width:0;min-height:0}
+.portrait-zoom:hover{outline:1px solid var(--green)}
+.portrait-viewer{max-width:96vw;max-height:96vh;padding:12px;color:inherit;background:#151819;border:1px solid var(--line);border-radius:10px}
+.portrait-viewer::backdrop{background:#050706e8}
+.portrait-viewer .row{margin-bottom:10px}.portrait-viewer strong{flex:1}
+.portrait-viewer img{display:block;object-fit:contain;width:min(90vw,82vh);max-height:80vh;cursor:zoom-out}
+body:has(.portrait-viewer[open]){overflow:hidden}
+#portraitFilter{padding:0 2px;color:var(--green);background:transparent;border:none;font-size:13px}
+#portraitFilter:hover{text-decoration:underline}
+.profile-review:not([hidden]){margin-bottom:13px;padding:0 0 12px;border-bottom:1px solid var(--line)}
+@media(max-width:720px){.portrait-grid{gap:7px}.portrait-grid .labels{font-size:12px}.portrait-viewer strong{flex-basis:100%}}
+</style></head>
 <body><div class="wrap">
 <header><h1>动物毛发 · 逐项修复对比</h1><div class="links"><a href="../">原 64 项对比 ↗</a></div></header><nav><button id="current">最新修复对比 <b>394</b></button><button id="library">全部口眼核查 <b>686</b></button><span id="live"></span></nav>
-<div class="row" style="padding-bottom:8px"><a href="?tab=current&amp;filter=ready">只看已回片 ↗</a><a href="?tab=current&amp;filter=eye">眼部修复 · 122</a><a href="?tab=current&amp;filter=mouth">口部修复 · 364</a><a href="?tab=current&amp;filter=both">眼口合并 · 92</a></div>
+<div class="row" style="padding-bottom:8px"><button id="portraitFilter" type="button">只看已回近景 ↗</button><span class="soft" id="portraitCount" aria-live="polite">正在读取近景进度…</span><a href="?tab=current&amp;filter=ready">只看已回片 ↗</a><a href="?tab=current&amp;filter=eye">眼部修复 · 122</a><a href="?tab=current&amp;filter=mouth">口部修复 · 364</a><a href="?tab=current&amp;filter=both">眼口合并 · 92</a></div>
 <small id="gradeInfo">按本轮改动范围分级。材质与贴图调整归为轻度，局部蒙皮、牙弓、眼睑及动作校正归为中度。画面观感另行复核。</small><div id="grades" class="soft"></div>
 <p id="intro">左侧为修复前参考，右侧为本轮 OpenSandbox 16 采样成片，按秒同步循环。视频通过全片解码与哈希校验后自动显示。未回片时仅显示状态。</p>
 <div class="row" id="filters"><input id="search" type="search" placeholder="搜编号、动物、动作、问题或修复内容" aria-label="搜索"><select id="family" aria-label="动物分类"></select><select id="degree" aria-label="修复程度"></select><select id="filter" aria-label="筛选"></select><button id="reset">重置</button><span class="soft" id="stats" aria-live="polite"></span></div>
 <main id="main">正在读取修复记录…</main></div>
 <button id="up" title="返回顶部" hidden>↑ 顶部</button><div id="notice" hidden></div>
-<script src="show.js?v=original2"></script></body></html>
+<script src="show.js?v=portraits1"></script></body></html>
