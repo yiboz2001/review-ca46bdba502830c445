@@ -60,7 +60,7 @@ const portraits=(()=>{
  const views=[['front','正面 · 双眼与鼻头'],['detail','侧前方 · 口鼻与下颌']]
  const phases={preparing:'近景准备中',importing:'近景正在导入',imported:'近景已导入',queued:'近景排队中',running:'近景渲染中',checking:'近景校验中',finished:'近景等待校验',blocked:'近景提交受阻',error:'近景需复核',failed:'近景未完成',cancelled:'近景已取消',canceled:'近景已取消',verified:'近景文件待核对'}
  let items=new Map(),busy=false,connected=false,everLoaded=false,focusId=''
- const has=code=>!!items.get(code)?.ready
+ const has=code=>!!items.get(code)?.ready&&($('filter').value!=='approved'||!items.get(code)?.earlier)
  function zoom(code,r,index){
   const dlg=make(document.body,'dialog','','portrait-viewer')
   const bar=make(dlg,'div','','row'),title=make(bar,'strong')
@@ -115,15 +115,24 @@ const portraits=(()=>{
  }
  function refreshCards(){
   const scope=Array.isArray(data)?baseRows():data[tab]
-  document.body.classList.toggle('portraitOnly',$('filter').value==='portraits')
+  document.body.classList.toggle('portraitOnly',['approved','portraits'].includes($('filter').value))
   const n=scope.filter(v=>has(v.code)).length
   $('portraitCount').textContent=everLoaded?'已回近景 '+n+' / '+scope.length+' 组'+(connected?'':' · 显示上次进度'):connected?'近景等待回执':'近景进度暂不可用'
-  const pick=$('filter').value==='portraits'
+  const pick=['approved','portraits'].includes($('filter').value)
+  if(pick){const earlier=scope.filter(v=>items.get(v.code)?.earlier).length
+   if(earlier&&$('filter').value==='portraits')$('portraitCount').textContent+=' · 含 '+earlier+' 组待换版'
+  }
   if(pick){
    const visible=scope.filter(matches)
    if(visible.length!==rows.length||visible.some((v,i)=>v!==rows[i])){
-    const anchor=rows.find(r=>loaded.has($('repair-'+r.code)))?.code
-    render(anchor||focusId);focusId=''
+    const y=$('filters').getBoundingClientRect().bottom
+    const card=scrollY>0?[...$('main').children].find(c=>c.tagName==='ARTICLE'&&c.getBoundingClientRect().bottom>y):null
+    const id=card?.id,offset=card?.getBoundingClientRect().top
+    const saved=new URL(location.href);saved.searchParams.set('filter',$('filter').value)
+    if(document.querySelector('dialog[open]'))return
+    render(id?.replace(/^repair-/,'')||focusId);focusId=''
+    history.replaceState(null,'',saved)
+    if(id&&$(id))scrollBy(0,$(id).getBoundingClientRect().top-offset)
    }
    if(!rows.length&&$('empty'))$('empty').textContent=everLoaded?'当前筛选下还没有已回近景。':'近景清单尚未就绪，页面会自动更新。'
   }
@@ -145,8 +154,9 @@ const portraits=(()=>{
   const path=isLocal?'mouth/portraits.json':'portraits.json'
   const interval=isLocal?20000:90000
   focusId=new URLSearchParams(location.search).get('id')||''
-  document.body.classList.toggle('portraitOnly',$('filter').value==='portraits')
-  $('filter').addEventListener('change',()=>document.body.classList.toggle('portraitOnly',$('filter').value==='portraits'))
+  document.body.classList.toggle('portraitOnly',['approved','portraits'].includes($('filter').value))
+  $('filter').addEventListener('change',()=>document.body.classList.toggle('portraitOnly',['approved','portraits'].includes($('filter').value)))
+  $('approvedFilter').onclick=()=>{$('filter').value='approved';render();refreshCards()}
   $('portraitFilter').onclick=()=>{$('filter').value='portraits';render();refreshCards()}
   async function update(){
    if(busy)return
@@ -245,7 +255,7 @@ function menus(){
 }
 function matches(r){
  const q=$('search').value.toLowerCase().trim(),family=$('family').value,tag=$('filter').value
- return (!$('degree').value||String(r.grade)===$('degree').value)&&(!family||r.group===family)&&(!q||r.search.includes(q))&&(!tag||({portraits:portraits.has(r.code),ready:r.movie,waiting:r.changes.length&&!r.movie,eye:r.changes.some(x=>x[0]==='眼部'),mouth:r.changes.some(x=>x[0]==='口部'),both:r.changes.length===2,failed:['failed','error','blocked'].includes(r.state),same:!r.changes.length})[tag])
+ return (!$('degree').value||String(r.grade)===$('degree').value)&&(!family||r.group===family)&&(!q||r.search.includes(q))&&(!tag||({approved:portraits.has(r.code),portraits:portraits.has(r.code),ready:r.movie,waiting:r.changes.length&&!r.movie,eye:r.changes.some(x=>x[0]==='眼部'),mouth:r.changes.some(x=>x[0]==='口部'),both:r.changes.length===2,failed:['failed','error','blocked'].includes(r.state),same:!r.changes.length})[tag])
 }
 function go(i){if(!cards[i])return;cards[active]?.classList.remove('focused');active=i;cards[i].classList.add('focused');cards[i].scrollIntoView({block:'start'});history.replaceState(null,'',pageURL(tab,rows[i].code))}
 function render(id){
@@ -293,7 +303,7 @@ async function init(){
  $('family').replaceChildren(new Option('全部分类',''));for(const f of new Set(baseRows().map(x=>x.group)))$('family').add(new Option(f,f))
  menus()
  $('filter').replaceChildren(new Option('全部状态',''))
- $('filter').add(new Option('只看已回近景','portraits'))
+ $('filter').add(new Option('只看已回近景','portraits'));$('filter').add(new Option('只看最新版近景','approved'))
  for(const [k,v] of [['ready','只看已有成片'],['waiting','尚未出片'],['eye','眼部修复'],['mouth','口部修复'],['both','眼口合并'],['failed','出片异常'],['same','沿用原件']])if(k!=='same'||tab==='library')$('filter').add(new Option(v,k))
  $('filter').value=params.get('filter')||(params.get('ready')==='1'?'ready':'')
  $('family').onchange=()=>{menus();render()}

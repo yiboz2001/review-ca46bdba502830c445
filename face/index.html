@@ -67,17 +67,17 @@ body:has(.portrait-viewer[open]){overflow:hidden}
 .portraitOnly .portraits{padding-top:0;border:0;margin-top:0}
 .portraitOnly .portraits .portrait-grid{width:100%}
 .portraitOnly .portraits .versionNote{width:100%;margin:0}
-#portraitFilter{padding:0 2px;color:var(--green);background:transparent;border:none;font-size:13px}
+#approvedFilter,#portraitFilter{padding:0 2px;color:var(--green);background:transparent;border:none;font-size:13px}
 #portraitFilter:hover{text-decoration:underline}
 .profile-review:not([hidden]){margin-bottom:13px;padding:0 0 12px;border-bottom:1px solid var(--line)}
 @media(max-width:720px){.portrait-grid{gap:7px}.portrait-grid .labels{font-size:12px}.portrait-viewer strong{flex-basis:100%}}
 </style></head>
 <body><div class="wrap">
 <header><h1>动物毛发 · 逐项修复对比</h1><div class="links"><a href="../">原 64 项对比 ↗</a></div></header><nav><button id="current">最新修复对比 <b>394</b></button><button id="library">全部口眼核查 <b>686</b></button><span id="live"></span></nav>
-<div class="row" style="padding-bottom:8px"><button id="portraitFilter" type="button">只看已回近景 ↗</button><span class="soft" id="portraitCount" aria-live="polite">正在读取近景进度…</span><a href="?tab=current&amp;filter=ready">只看已回片 ↗</a><a href="?tab=current&amp;filter=eye">眼部修复 · 122</a><a href="?tab=current&amp;filter=mouth">口部修复 · 364</a><a href="?tab=current&amp;filter=both">眼口合并 · 92</a></div>
+<div class="row" style="padding-bottom:8px"><button id="approvedFilter" type="button">只看最新版近景 ↗</button><button id="portraitFilter" type="button">只看已回近景 ↗</button><span class="soft" id="portraitCount" aria-live="polite">正在读取近景进度…</span><a href="?tab=current&amp;filter=ready">只看已回片 ↗</a><a href="?tab=current&amp;filter=eye">眼部修复 · 122</a><a href="?tab=current&amp;filter=mouth">口部修复 · 364</a><a href="?tab=current&amp;filter=both">眼口合并 · 92</a></div>
 <small id="gradeInfo">按本轮改动范围分级。材质与贴图调整归为轻度，局部蒙皮、牙弓、眼睑及动作校正归为中度。画面观感另行复核。</small><div id="grades" class="soft"></div>
 <p id="intro">左侧为修复前参考，右侧为本轮 OpenSandbox 16 采样成片，按秒同步循环。视频通过全片解码与哈希校验后自动显示。未回片时仅显示状态。</p>
 <div class="row" id="filters"><input id="search" type="search" placeholder="搜编号、动物、动作、问题或修复内容" aria-label="搜索"><select id="family" aria-label="动物分类"></select><select id="degree" aria-label="修复程度"></select><select id="filter" aria-label="筛选"></select><button id="reset">重置</button><span class="soft" id="stats" aria-live="polite"></span></div>
 <main id="main">正在读取修复记录…</main></div>
 <button id="up" title="返回顶部" hidden>↑ 顶部</button><div id="notice" hidden></div>
-<script src="show.js?v=portraits2"></script></body></html>
+<script src="show.js?v=portraits3"></script></body></html>
