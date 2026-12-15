@@ -83,9 +83,14 @@ const portraits=(()=>{
  function draw(section,code){
   const r=items.get(code)
   const status=phases[r?.state]||'近景等待回执'
-  const stamp=r?.ready?[r.front,r.detail,r.when].join('|'):status
+  const stamp=r?.ready?[r.front,r.detail,r.when,r.earlier].join('|'):status
   if(section.dataset.stamp===stamp)return
   section.dataset.stamp=stamp;section.replaceChildren()
+  if(r?.ready){
+   const ctl=make(section,'button','展开全身视频','mini fullToggle')
+   ctl.onclick=()=>{const opened=section.closest('.pair').classList.toggle('showBody');ctl.textContent=opened?'收起全身视频':'展开全身视频'}
+  }
+  if(r?.earlier)make(section,'p','此近景对应修订前版本，最新修订正在等待新图。','versionNote')
   if(!r?.ready){
    make(section,'span','头部近景 · 正面和侧前方','soft')
    make(section,'span',status,['error','failed','blocked','verified'].includes(r?.state)?'warn':'soft')
@@ -102,7 +107,7 @@ const portraits=(()=>{
    img.onerror=()=>{img.hidden=true;make(button,'span','未能载入，点击重新查看')}
    img.src=r[key];button.onclick=()=>zoom(code,r,i)
   }
-  make(section,'small','推荐工程头部近景'+r.when+' · 点击放大，可切换角度')
+  make(section,'small',(r.earlier?'旧版近景':'推荐工程头部近景')+r.when+' · 点击放大，可切换角度')
  }
  function mount(pair,code){
   const box=make(pair,'section','','portraits')
@@ -110,6 +115,7 @@ const portraits=(()=>{
  }
  function refreshCards(){
   const scope=Array.isArray(data)?baseRows():data[tab]
+  document.body.classList.toggle('portraitOnly',$('filter').value==='portraits')
   const n=scope.filter(v=>has(v.code)).length
   $('portraitCount').textContent=everLoaded?'已回近景 '+n+' / '+scope.length+' 组'+(connected?'':' · 显示上次进度'):connected?'近景等待回执':'近景进度暂不可用'
   const pick=$('filter').value==='portraits'
@@ -139,6 +145,8 @@ const portraits=(()=>{
   const path=isLocal?'mouth/portraits.json':'portraits.json'
   const interval=isLocal?20000:90000
   focusId=new URLSearchParams(location.search).get('id')||''
+  document.body.classList.toggle('portraitOnly',$('filter').value==='portraits')
+  $('filter').addEventListener('change',()=>document.body.classList.toggle('portraitOnly',$('filter').value==='portraits'))
   $('portraitFilter').onclick=()=>{$('filter').value='portraits';render();refreshCards()}
   async function update(){
    if(busy)return

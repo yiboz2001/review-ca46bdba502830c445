@@ -61,6 +61,12 @@ summary{color:#c4d3cd}details[open] summary{margin-bottom:10px}.files code{displ
 .portrait-viewer .row{margin-bottom:10px}.portrait-viewer strong{flex:1}
 .portrait-viewer img{display:block;object-fit:contain;width:min(90vw,82vh);max-height:80vh;cursor:zoom-out}
 body:has(.portrait-viewer[open]){overflow:hidden}
+.fullToggle{display:none}
+.portraitOnly .pair:not(.showBody)>.films,.portraitOnly .pair:not(.showBody)>.player,.portraitOnly .pair:not(.showBody)>small,.portraitOnly .pair:not(.showBody)>.versionNote{display:none}
+.portraitOnly .fullToggle{display:block;order:4}
+.portraitOnly .portraits{padding-top:0;border:0;margin-top:0}
+.portraitOnly .portraits .portrait-grid{width:100%}
+.portraitOnly .portraits .versionNote{width:100%;margin:0}
 #portraitFilter{padding:0 2px;color:var(--green);background:transparent;border:none;font-size:13px}
 #portraitFilter:hover{text-decoration:underline}
 .profile-review:not([hidden]){margin-bottom:13px;padding:0 0 12px;border-bottom:1px solid var(--line)}
@@ -74,4 +80,4 @@ body:has(.portrait-viewer[open]){overflow:hidden}
 <div class="row" id="filters"><input id="search" type="search" placeholder="搜编号、动物、动作、问题或修复内容" aria-label="搜索"><select id="family" aria-label="动物分类"></select><select id="degree" aria-label="修复程度"></select><select id="filter" aria-label="筛选"></select><button id="reset">重置</button><span class="soft" id="stats" aria-live="polite"></span></div>
 <main id="main">正在读取修复记录…</main></div>
 <button id="up" title="返回顶部" hidden>↑ 顶部</button><div id="notice" hidden></div>
-<script src="show.js?v=portraits1"></script></body></html>
+<script src="show.js?v=portraits2"></script></body></html>
