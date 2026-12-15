@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 01:20:12",
+ "updated": "2026-12-16 01:30:50",
  "items": {
   "N050": {
    "state": "verified",
@@ -1033,7 +1033,7 @@
   "D036": {
    "state": "verified",
    "frame": 120,
-   "earlier": false,
+   "earlier": true,
    "front": "heads/D036-front.jpg",
    "detail": "heads/D036-detail.jpg"
   },
@@ -1047,28 +1047,28 @@
   "D038": {
    "state": "verified",
    "frame": 9,
-   "earlier": false,
+   "earlier": true,
    "front": "heads/D038-front.jpg",
    "detail": "heads/D038-detail.jpg"
   },
   "D039": {
    "state": "verified",
    "frame": 20,
-   "earlier": false,
+   "earlier": true,
    "front": "heads/D039-front.jpg",
    "detail": "heads/D039-detail.jpg"
   },
   "D040": {
    "state": "verified",
    "frame": 13,
-   "earlier": false,
+   "earlier": true,
    "front": "heads/D040-front.jpg",
    "detail": "heads/D040-detail.jpg"
   },
   "D041": {
    "state": "verified",
    "frame": 71,
-   "earlier": false,
+   "earlier": true,
    "front": "heads/D041-front.jpg",
    "detail": "heads/D041-detail.jpg"
   },
@@ -2217,7 +2217,7 @@
   "C011": {
    "state": "verified",
    "frame": 19,
-   "earlier": false,
+   "earlier": true,
    "front": "heads/C011-front.jpg",
    "detail": "heads/C011-detail.jpg"
   },
@@ -2273,7 +2273,7 @@
   "C025": {
    "state": "verified",
    "frame": 11,
-   "earlier": false,
+   "earlier": true,
    "front": "heads/C025-front.jpg",
    "detail": "heads/C025-detail.jpg"
   },
@@ -2301,7 +2301,7 @@
   "C031": {
    "state": "verified",
    "frame": 28,
-   "earlier": false,
+   "earlier": true,
    "front": "heads/C031-front.jpg",
    "detail": "heads/C031-detail.jpg"
   },
@@ -2322,7 +2322,7 @@
   "C034": {
    "state": "verified",
    "frame": 11,
-   "earlier": false,
+   "earlier": true,
    "front": "heads/C034-front.jpg",
    "detail": "heads/C034-detail.jpg"
   },
@@ -2413,7 +2413,7 @@
   "C052": {
    "state": "verified",
    "frame": 11,
-   "earlier": false,
+   "earlier": true,
    "front": "heads/C052-front.jpg",
    "detail": "heads/C052-detail.jpg"
   },
@@ -2448,7 +2448,7 @@
   "C058": {
    "state": "verified",
    "frame": 68,
-   "earlier": false,
+   "earlier": true,
    "front": "heads/C058-front.jpg",
    "detail": "heads/C058-detail.jpg"
   },
@@ -2488,7 +2488,7 @@
   "C079": {
    "state": "verified",
    "frame": 80,
-   "earlier": false,
+   "earlier": true,
    "front": "heads/C079-front.jpg",
    "detail": "heads/C079-detail.jpg"
   },
@@ -2522,42 +2522,42 @@
   "F003_02": {
    "state": "verified",
    "frame": 44,
-   "earlier": false,
+   "earlier": true,
    "front": "heads/F003_02-front.jpg",
    "detail": "heads/F003_02-detail.jpg"
   },
   "F003_03": {
    "state": "verified",
    "frame": 44,
-   "earlier": false,
+   "earlier": true,
    "front": "heads/F003_03-front.jpg",
    "detail": "heads/F003_03-detail.jpg"
   },
   "F003_04": {
    "state": "verified",
    "frame": 44,
-   "earlier": false,
+   "earlier": true,
    "front": "heads/F003_04-front.jpg",
    "detail": "heads/F003_04-detail.jpg"
   },
   "F003_05": {
    "state": "verified",
    "frame": 44,
-   "earlier": false,
+   "earlier": true,
    "front": "heads/F003_05-front.jpg",
    "detail": "heads/F003_05-detail.jpg"
   },
   "F003_06": {
    "state": "verified",
    "frame": 44,
-   "earlier": false,
+   "earlier": true,
    "front": "heads/F003_06-front.jpg",
    "detail": "heads/F003_06-detail.jpg"
   },
   "F003_07": {
    "state": "verified",
    "frame": 44,
-   "earlier": false,
+   "earlier": true,
    "front": "heads/F003_07-front.jpg",
    "detail": "heads/F003_07-detail.jpg"
   },
@@ -3037,10 +3037,18 @@
    "state": "preparing"
   },
   "F040_01": {
-   "state": "running"
+   "state": "verified",
+   "frame": 24,
+   "earlier": false,
+   "front": "heads/F040_01-front.jpg",
+   "detail": "heads/F040_01-detail.jpg"
   },
   "F040_02": {
-   "state": "running"
+   "state": "verified",
+   "frame": 24,
+   "earlier": false,
+   "front": "heads/F040_02-front.jpg",
+   "detail": "heads/F040_02-detail.jpg"
   },
   "F042_01": {
    "state": "verified",
@@ -3050,16 +3058,32 @@
    "detail": "heads/F042_01-detail.jpg"
   },
   "F043_01": {
-   "state": "running"
+   "state": "verified",
+   "frame": 16,
+   "earlier": false,
+   "front": "heads/F043_01-front.jpg",
+   "detail": "heads/F043_01-detail.jpg"
   },
   "F046_01": {
-   "state": "running"
+   "state": "verified",
+   "frame": 22,
+   "earlier": false,
+   "front": "heads/F046_01-front.jpg",
+   "detail": "heads/F046_01-detail.jpg"
   },
   "F046_02": {
-   "state": "running"
+   "state": "verified",
+   "frame": 22,
+   "earlier": false,
+   "front": "heads/F046_02-front.jpg",
+   "detail": "heads/F046_02-detail.jpg"
   },
   "F046_03": {
-   "state": "running"
+   "state": "verified",
+   "frame": 22,
+   "earlier": false,
+   "front": "heads/F046_03-front.jpg",
+   "detail": "heads/F046_03-detail.jpg"
   },
   "F046_04": {
    "state": "imported"
@@ -3092,22 +3116,22 @@
    "state": "imported"
   },
   "F054_12": {
-   "state": "importing"
+   "state": "imported"
   },
   "F054_13": {
-   "state": "importing"
+   "state": "imported"
   },
   "F054_14": {
-   "state": "importing"
+   "state": "imported"
   },
   "F054_15": {
-   "state": "importing"
+   "state": "imported"
   },
   "F054_16": {
-   "state": "importing"
+   "state": "imported"
   },
   "F054_17": {
-   "state": "importing"
+   "state": "imported"
   },
   "F055_01": {
    "state": "importing"
