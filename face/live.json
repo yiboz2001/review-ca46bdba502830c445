@@ -1,5 +1,5 @@
 {
- "time": "2026-12-16 00:34:17",
+ "time": "2026-12-16 00:42:38",
  "clips": {
   "Bt1-35": {
    "src": "clips/Bt1-35.mp4",
@@ -3281,6 +3281,16 @@
    ],
    "review": false
   },
+  "N017": {
+   "src": "clips/N017.mp4",
+   "frames": 44,
+   "fps": 30.0,
+   "size": [
+    512,
+    318
+   ],
+   "review": false
+  },
   "N018": {
    "src": "clips/N018.mp4",
    "frames": 49,
@@ -3501,6 +3511,16 @@
    ],
    "review": false
   },
+  "N048": {
+   "src": "clips/N048.mp4",
+   "frames": 18,
+   "fps": 30.0,
+   "size": [
+    512,
+    368
+   ],
+   "review": false
+  },
   "N049": {
    "src": "clips/N049.mp4",
    "frames": 49,
@@ -3558,6 +3578,16 @@
    "size": [
     512,
     342
+   ],
+   "review": false
+  },
+  "N059": {
+   "src": "clips/N059.mp4",
+   "frames": 41,
+   "fps": 30.0,
+   "size": [
+    512,
+    386
    ],
    "review": false
   },
@@ -3678,6 +3708,16 @@
    "size": [
     512,
     312
+   ],
+   "review": false
+  },
+  "N082": {
+   "src": "clips/N082.mp4",
+   "frames": 44,
+   "fps": 30.0,
+   "size": [
+    512,
+    328
    ],
    "review": false
   },
@@ -4153,7 +4193,7 @@
   "N013": "verified",
   "N015": "verified",
   "N016": "verified",
-  "N017": "running",
+  "N017": "verified",
   "N018": "verified",
   "N019": "verified",
   "N022": "verified",
@@ -4177,7 +4217,7 @@
   "N043": "verified",
   "N044": "verified",
   "N045": "verified",
-  "N048": "queued",
+  "N048": "verified",
   "N049": "verified",
   "N052": "running",
   "N053": "verified",
@@ -4185,7 +4225,7 @@
   "N055": "verified",
   "N057": "verified",
   "N058": "verified",
-  "N059": "queued",
+  "N059": "verified",
   "N061": "verified",
   "N062": "verified",
   "N063": "verified",
@@ -4193,13 +4233,13 @@
   "N066": "verified",
   "N069": "verified",
   "N070": "verified",
-  "N073": "queued",
+  "N073": "running",
   "N074": "verified",
   "N077": "verified",
   "N078": "verified",
   "N079": "verified",
   "N081": "verified",
-  "N082": "running",
+  "N082": "verified",
   "N083": "verified",
   "P016": "queued",
   "W016": "verified",
